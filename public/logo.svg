@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title description">
+  <title id="title">IssueMint</title>
+  <desc id="description">A form page with checkboxes and a mint-leaf seal</desc>
+  <path d="M14 6h25l11 11v34a7 7 0 0 1-7 7H14a7 7 0 0 1-7-7V13a7 7 0 0 1 7-7Z" fill="#f6f8fa" stroke="#1f6feb" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M39 6v11h11" fill="#dbeafe" stroke="#1f6feb" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="15" y="22" width="9" height="9" rx="2" fill="#ffffff" stroke="#1f6feb" stroke-width="2.5"/>
+  <path d="m17.5 26.3 2 2 3.5-4" fill="none" stroke="#238636" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M29 25.5h12M29 30h8" fill="none" stroke="#57606a" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="15" y="38" width="9" height="9" rx="2" fill="#ffffff" stroke="#1f6feb" stroke-width="2.5"/>
+  <path d="M29 41.5h10M29 46h7" fill="none" stroke="#57606a" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="47" cy="46" r="12" fill="#2da44e" stroke="#ffffff" stroke-width="2.5"/>
+  <path d="M46.7 51.5c-.2-5 1.6-8.6 5.7-11.1M47.7 46.2c-4.2.1-6.7-1.8-7.5-5.7 4.3-.3 6.9 1.7 7.5 5.7Zm.2.1c.2-4.2 2.2-6.5 6.2-7-.1 4.2-2.1 6.5-6.2 7Z" fill="#b7f5c5" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

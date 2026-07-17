@@ -1,0 +1,44 @@
+name: Documentation issue
+description: Report missing, unclear, or incorrect documentation.
+title: '[Docs]: '
+labels:
+  - documentation
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping make the documentation clearer and more accurate.
+  - type: input
+    id: location
+    attributes:
+      label: Documentation location
+      description: Link to the page or name the file and section.
+      placeholder: 'README.md: Import and export'
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What needs to change?
+      description: Quote only the minimum needed context, then explain the problem.
+      placeholder: The current text says ... but the application behaves ...
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type of documentation problem
+      options:
+        - Incorrect information
+        - Missing information
+        - Unclear wording
+        - Broken link or example
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I checked the latest version of the documentation.
+          required: true

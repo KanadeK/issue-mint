@@ -1,0 +1,57 @@
+name: Bug report
+description: Report a reproducible problem in IssueMint.
+title: '[Bug]: '
+labels:
+  - bug
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve IssueMint. Please do not include secrets, private repository data, or personal information.
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      description: Include the browser name and complete version.
+      placeholder: 'Firefox 128.0'
+    validations:
+      required: true
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Provide the smallest reproducible sequence and the result you expected.
+      placeholder: |
+        1. Open IssueMint ...
+        2. Add ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: yaml
+    attributes:
+      label: Minimal, non-sensitive YAML
+      description: If relevant, paste a minimal fixture with all secrets and private data removed.
+      render: yaml
+    validations:
+      required: false
+  - type: dropdown
+    id: theme
+    attributes:
+      label: Theme
+      options:
+        - Light
+        - Dark
+        - Both
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-submission checks
+      options:
+        - label: I searched the existing issues for this problem.
+          required: true
+        - label: I removed credentials, private repository data, and personal information.
+          required: true

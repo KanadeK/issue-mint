@@ -1,0 +1,272 @@
+.panel {
+  display: flex;
+  min-width: 0;
+  height: 100%;
+  flex-direction: column;
+  overflow: hidden auto;
+  border-right: 1px solid var(--im-border);
+  background: var(--im-surface);
+}
+
+.section {
+  padding: 14px;
+  border-bottom: 1px solid var(--im-border-muted);
+}
+
+.section h2 {
+  margin: 0 0 9px;
+  color: var(--im-text-muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.presetList,
+.fieldLibrary {
+  display: grid;
+  gap: 6px;
+}
+
+.presetButton,
+.libraryButton {
+  display: flex;
+  width: 100%;
+  min-height: 32px;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 8px;
+  border: 1px solid transparent;
+  border-radius: var(--im-radius);
+  background: transparent;
+  color: var(--im-text);
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.presetButton:hover,
+.libraryButton:hover {
+  border-color: var(--im-border);
+  background: var(--im-surface-subtle);
+}
+
+.presetButton[aria-pressed='true'] {
+  border-color: color-mix(in srgb, var(--im-accent) 35%, var(--im-border));
+  background: var(--im-accent-soft);
+  color: var(--im-accent);
+}
+
+.fieldLibrary {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.libraryButton span {
+  min-width: 0;
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fieldListSection {
+  flex: 1;
+}
+
+.sectionTitleRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sectionTitleRow span {
+  color: var(--im-text-subtle);
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 11px;
+}
+
+.fieldList {
+  display: grid;
+  gap: 8px;
+}
+
+.fieldCard {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--im-border);
+  border-radius: var(--im-radius);
+  background: var(--im-surface);
+  transition:
+    border-color 160ms ease,
+    background-color 160ms ease,
+    opacity 160ms ease,
+    transform 160ms ease;
+}
+
+.fieldCard:hover {
+  border-color: color-mix(in srgb, var(--im-text-muted) 55%, var(--im-border));
+}
+
+.selectedCard {
+  border-color: var(--im-accent);
+  box-shadow: inset 3px 0 0 var(--im-accent);
+}
+
+.dragging {
+  z-index: 10;
+  opacity: 0.65;
+  box-shadow: var(--im-shadow);
+}
+
+.cardHeader {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 5px;
+  padding: 6px;
+}
+
+.dragHandle {
+  display: grid;
+  width: 24px;
+  min-width: 24px;
+  height: 28px;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--im-text-subtle);
+  cursor: grab;
+  touch-action: none;
+}
+
+.dragHandle:active {
+  cursor: grabbing;
+}
+
+.cardTitle {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  align-items: center;
+  gap: 6px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--im-text);
+  text-align: left;
+  cursor: pointer;
+  white-space: normal;
+}
+
+.cardTitle > span:first-child {
+  min-width: 0;
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.typeBadge {
+  padding: 0 4px;
+  border: 1px solid var(--im-border);
+  border-radius: 4px;
+  color: var(--im-text-subtle);
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 9px;
+  font-weight: 400;
+}
+
+.quickEdit {
+  padding: 0 8px 8px;
+}
+
+.quickEditGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: 6px;
+}
+
+.compactField {
+  display: grid;
+  min-width: 0;
+  gap: 3px;
+  color: var(--im-text-muted);
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.compactField input,
+.compactField textarea {
+  width: 100%;
+  min-height: 28px;
+  padding: 4px 6px;
+  resize: vertical;
+  border: 1px solid var(--im-border);
+  border-radius: 4px;
+  background: var(--im-surface-subtle);
+  color: var(--im-text);
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.cardActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 3px;
+  padding: 5px 6px;
+  border-top: 1px solid var(--im-border-muted);
+}
+
+.cardActions button {
+  width: 26px;
+  min-width: 26px;
+  min-height: 26px;
+}
+
+.empty {
+  margin: 12px 0;
+  padding: 14px;
+  border: 1px dashed var(--im-border);
+  border-radius: var(--im-radius);
+  color: var(--im-text-muted);
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.importExport {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  padding: 10px 14px 6px;
+  border-top: 1px solid var(--im-border);
+  background: var(--im-surface);
+}
+
+.privacy {
+  margin: 0;
+  padding: 5px 14px 12px;
+  color: var(--im-text-subtle);
+  font-size: 10px;
+  text-align: center;
+}
+
+@media (max-width: 899px) {
+  .panel {
+    height: auto;
+    min-height: 100%;
+    overflow: visible;
+    border-right: 0;
+  }
+
+  .fieldLibrary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .quickEditGrid {
+    grid-template-columns: 1fr;
+  }
+}

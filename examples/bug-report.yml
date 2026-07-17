@@ -1,0 +1,62 @@
+name: Bug report
+description: Report a reproducible problem with a project.
+title: '[Bug]: '
+labels:
+  - bug
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a problem.
+        Please remove secrets and personal information from logs before submitting.
+  - type: input
+    id: summary
+    attributes:
+      label: Summary
+      description: What went wrong?
+      placeholder: 'Example: Export stops after choosing a filename'
+    validations:
+      required: true
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: Steps to reproduce
+      description: List the smallest set of steps that consistently shows the problem.
+      placeholder: |
+        1. Open ...
+        2. Select ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant log output
+      description: Paste sanitized console output if it helps reproduce the issue.
+      render: shell
+    validations:
+      required: false
+  - type: dropdown
+    id: operating-system
+    attributes:
+      label: Operating system
+      description: Select every operating system where you reproduced the problem.
+      multiple: true
+      options:
+        - Windows
+        - macOS
+        - Linux
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-submission checks
+      description: Confirm these items before submitting.
+      options:
+        - label: I searched for an existing issue that describes this problem.
+          required: true
+        - label: I removed credentials and private data from this report.
+          required: true

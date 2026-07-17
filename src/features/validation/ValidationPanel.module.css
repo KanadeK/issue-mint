@@ -1,0 +1,90 @@
+.panel,
+.compactPanel {
+  min-height: 0;
+  overflow: auto;
+  background: var(--im-surface);
+}
+
+.panel {
+  height: 100%;
+  padding: 14px;
+}
+
+.panel h2 {
+  margin: 0 0 10px;
+  font-size: 13px;
+}
+
+.compactPanel {
+  max-height: 150px;
+  flex: 0 0 auto;
+  padding: 6px;
+  border-top: 1px solid var(--im-border);
+}
+
+.list {
+  display: grid;
+  gap: 5px;
+}
+
+.issue {
+  display: flex;
+  width: 100%;
+  align-items: flex-start;
+  gap: 7px;
+  padding: 7px 8px;
+  border: 1px solid transparent;
+  border-radius: var(--im-radius);
+  background: transparent;
+  color: var(--im-text);
+  font-size: 11px;
+  line-height: 1.4;
+  text-align: left;
+  white-space: normal;
+  cursor: pointer;
+}
+
+.issue:hover {
+  border-color: var(--im-border);
+  background: var(--im-surface-subtle);
+}
+
+.issue[data-severity='error'] > svg {
+  flex: 0 0 auto;
+  color: var(--im-danger);
+}
+
+.issue[data-severity='warning'] > svg {
+  flex: 0 0 auto;
+  color: var(--im-warning);
+}
+
+.issue span {
+  display: grid;
+  min-width: 0;
+  gap: 1px;
+}
+
+.issue strong {
+  color: var(--im-text-subtle);
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 9px;
+  font-weight: 500;
+}
+
+.empty {
+  display: flex;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 24px;
+  color: var(--im-success);
+  font-size: 13px;
+}
+
+@media (max-width: 899px) {
+  .compactPanel {
+    max-height: none;
+  }
+}

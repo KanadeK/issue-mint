@@ -1,0 +1,68 @@
+.app {
+  display: flex;
+  width: 100%;
+  min-height: 100dvh;
+  height: 100dvh;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--im-canvas);
+  color: var(--im-text);
+}
+
+.desktopWorkspace {
+  display: grid;
+  min-height: 0;
+  flex: 1;
+  grid-template-columns: minmax(286px, 320px) minmax(430px, 1fr) minmax(350px, 400px);
+  overflow: hidden;
+}
+
+.mobileWorkspace {
+  display: flex;
+  min-height: 0;
+  flex: 1;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.mobileTabs {
+  flex: 0 0 auto;
+}
+
+.mobileTabs > button {
+  flex: 1;
+}
+
+.mobileStatus {
+  flex: 0 0 auto;
+  padding: 4px 10px;
+  border-bottom: 1px solid var(--im-border);
+  background: var(--im-success-soft);
+  color: var(--im-success);
+  font-size: 10px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.mobileStatus[data-status='error'] {
+  background: var(--im-danger-soft);
+  color: var(--im-danger);
+}
+
+.mobilePanel {
+  min-height: 0;
+  flex: 1;
+  overflow: auto;
+}
+
+@media (max-width: 1240px) {
+  .desktopWorkspace {
+    grid-template-columns: minmax(276px, 300px) minmax(390px, 1fr) minmax(330px, 360px);
+  }
+}
+
+@media (max-width: 899px) {
+  .app {
+    height: 100dvh;
+  }
+}

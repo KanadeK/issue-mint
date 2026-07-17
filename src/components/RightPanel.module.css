@@ -1,0 +1,16 @@
+.panel {
+  display: flex;
+  min-width: 0;
+  height: 100%;
+  flex-direction: column;
+  overflow: hidden;
+  border-left: 1px solid var(--im-border);
+  background: var(--im-surface);
+}
+
+.content {
+  display: flex;
+  min-height: 0;
+  flex: 1;
+  overflow: hidden;
+}

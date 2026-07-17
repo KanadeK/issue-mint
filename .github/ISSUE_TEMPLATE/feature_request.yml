@@ -1,0 +1,41 @@
+name: Feature request
+description: Propose an improvement to IssueMint.
+title: '[Feature]: '
+labels:
+  - enhancement
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: Explain the user need and desired outcome. Focused proposals are easiest to evaluate.
+  - type: input
+    id: problem
+    attributes:
+      label: Problem
+      description: What workflow is difficult or impossible today?
+      placeholder: 'I need to ...'
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Describe the user-visible behavior rather than only an implementation.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Describe workarounds or other designs you considered.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-submission checks
+      options:
+        - label: I searched for an existing request covering the same need.
+          required: true
+        - label: This proposal keeps user data local unless users explicitly choose otherwise.
+          required: true

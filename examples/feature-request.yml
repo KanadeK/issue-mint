@@ -1,0 +1,54 @@
+name: Feature request
+description: Suggest a focused improvement or new capability.
+title: '[Feature]: '
+labels:
+  - enhancement
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the user need before proposing an implementation.
+        Concrete examples help maintainers understand the trade-offs.
+  - type: input
+    id: problem
+    attributes:
+      label: Problem
+      description: What task is difficult or impossible today?
+      placeholder: 'I need to ...'
+    validations:
+      required: true
+  - type: textarea
+    id: proposed-solution
+    attributes:
+      label: Proposed solution
+      description: Explain the outcome you would like and why it helps.
+      placeholder: Describe the workflow from a user's point of view.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: What workarounds or other approaches have you tried?
+      value: None yet.
+    validations:
+      required: false
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Impact
+      description: How broadly would this improve the project?
+      options:
+        - Improves a common workflow
+        - Improves a specialized workflow
+        - Nice to have
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-submission checks
+      options:
+        - label: I searched for an existing request covering the same need.
+          required: true

@@ -1,0 +1,13 @@
+name: Empty options example
+description: This fixture intentionally contains a dropdown without options.
+title: '[Fixture]: '
+labels: []
+assignees: []
+body:
+  - type: dropdown
+    id: affected-area
+    attributes:
+      label: Affected area
+      options: []
+    validations:
+      required: true

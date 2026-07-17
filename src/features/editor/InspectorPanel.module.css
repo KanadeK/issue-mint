@@ -1,0 +1,153 @@
+.inspector {
+  display: flex;
+  min-height: 0;
+  flex: 1;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--im-surface);
+}
+
+.header {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--im-border-muted);
+}
+
+.header > div {
+  display: grid;
+  gap: 2px;
+}
+
+.header span {
+  color: var(--im-text-subtle);
+  font-size: 11px;
+}
+
+.header strong {
+  overflow: hidden;
+  color: var(--im-text);
+  font-size: 13px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.body {
+  min-height: 0;
+  flex: 1;
+  overflow: auto;
+  padding: 14px;
+}
+
+.formGrid {
+  display: grid;
+  gap: 13px;
+}
+
+.field {
+  display: grid;
+  min-width: 0;
+  gap: 5px;
+  color: var(--im-text-muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.field input,
+.field textarea,
+.field select {
+  width: 100%;
+  min-height: 32px;
+  padding: 5px 8px;
+  resize: vertical;
+  border: 1px solid var(--im-border);
+  border-radius: var(--im-radius);
+  background: var(--im-surface);
+  color: var(--im-text);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  color: var(--im-text-subtle);
+  opacity: 1;
+}
+
+.readonlyType {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--im-text-muted);
+  font-size: 12px;
+}
+
+.readonlyType code {
+  padding: 2px 6px;
+  border: 1px solid var(--im-border);
+  border-radius: 4px;
+  background: var(--im-surface-muted);
+  color: var(--im-text);
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 11px;
+}
+
+.checkField {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--im-text);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.checkField input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: var(--im-accent);
+}
+
+.optionSection {
+  display: grid;
+  gap: 8px;
+  padding-top: 4px;
+}
+
+.optionHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--im-text-muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.optionHeading button {
+  min-height: 28px;
+  padding: 3px 8px;
+  font-size: 11px;
+}
+
+.optionRow,
+.checkboxOption {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 32px;
+  align-items: end;
+  gap: 5px;
+}
+
+.checkboxOption {
+  grid-template-columns: minmax(0, 1fr) auto 32px;
+}
+
+.optionRow > button,
+.checkboxOption > button {
+  margin-bottom: 1px;
+}
+
+@media (max-width: 899px) {
+  .inspector {
+    min-height: 420px;
+    border-top: 1px solid var(--im-border);
+  }
+}

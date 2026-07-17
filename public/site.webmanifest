@@ -1,0 +1,19 @@
+{
+  "name": "IssueMint — Visual GitHub Issue Form Builder",
+  "short_name": "IssueMint",
+  "description": "Build, preview, validate, and export GitHub Issue Forms without writing YAML.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f8fa",
+  "theme_color": "#0969da",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
